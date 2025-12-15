@@ -1,4 +1,4 @@
-chromium (136.0.xxxx.xx-1~rkmpp) bookworm; urgency=medium
+chromium (136.0.7103.113-1~rkmpp) bookworm; urgency=medium
   * Build for Chromium 136 with rkmpp.
 
 chromium (136.0.7103.113-1~deb12u1) bookworm-security; urgency=high
