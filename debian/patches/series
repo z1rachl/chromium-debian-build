@@ -106,6 +106,24 @@ ungoogled/disable-privacy-sandbox.patch
 # i386 support
 i386/support-i386.patch
 
+# RKMPP (Rockchip) support
+rkmpp/0001-HACK-media-Support-V4L2-video-decoder.patch
+rkmpp/0002-HACK-media-gpu-v4l2-Enable-V4L2-VEA.patch
+rkmpp/0003-media-gpu-v4l2-Gen-libv4l2_stubs.patch
+rkmpp/0004-media-gpu-v4l2-Support-libv4l2-plugins.patch
+rkmpp/0005-media-capture-linux-Support-libv4l2-plugins.patch
+rkmpp/0006-cld3-Avoid-unaligned-accesses.patch
+rkmpp/0007-media-gpu-v4l2-Use-POLLIN-for-pending-event.patch
+rkmpp/0008-media-capture-linux-Prefer-using-the-first-device.patch
+rkmpp/0009-Create-new-fence-when-there-s-no-in-fences.patch
+rkmpp/0010-HACK-ozone-wayland-Force-disable-implicit-external-s.patch
+rkmpp/0011-HACK-media-capture-linux-Allow-camera-without-suppor.patch
+rkmpp/0012-content-gpu-Only-depend-dri-for-X11.patch
+rkmpp/0013-media-gpu-sandbox-Only-depend-dri-for-X11.patch
+rkmpp/0014-ui-gfx-linux-Force-disabling-modifiers.patch
+rkmpp/0015-HACK-ui-x11-Fix-config-choosing-error-with-Mali-DDK.patch
+rkmpp/0016-ui-ozone-wayland-Prefer-rockchip-drm-render-node.patch
+
 # POWER support
 ppc64le/sandbox/0001-linux-seccomp-bpf-ppc64-glibc-workaround-in-SIGSYS-h.patch
 ppc64le/sandbox/0001-sandbox-Enable-seccomp_bpf-for-ppc64.patch
